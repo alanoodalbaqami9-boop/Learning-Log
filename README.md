@@ -1,10 +1,10 @@
-# Learning-Log My Learning Journey
+Learning Log | My Learning Journey
 
 Welcome to my Learning Log!
 
 I am an Artificial Intelligence student, and this repository is dedicated to documenting my learning journey, technical skills, and progress throughout my Co-op Training.
 
- What I Have Learned
+📚 What I Have Learned
 
 * Setting up Visual Studio Code (VS Code).
 * Installing and configuring Git.
@@ -12,7 +12,7 @@ I am an Artificial Intelligence student, and this repository is dedicated to doc
 * Creating and setting up a GitHub account.
 * Connecting GitHub with VS Code.
 
- What I Want to Learn
+🎯 What I Want to Learn
 
 * Programming fundamentals.
 * Artificial Intelligence and Machine Learning.
@@ -20,7 +20,7 @@ I am an Artificial Intelligence student, and this repository is dedicated to doc
 * Git and GitHub version control.
 * Building practical AI projects.
 
- Tools & Technologies
+💻 Tools & Technologies
 
 * Visual Studio Code
 * Git
@@ -28,7 +28,7 @@ I am an Artificial Intelligence student, and this repository is dedicated to doc
 * Node.js
 * Python
 
- My Goals
+🚀 My Goals
 
 * Improve my technical and programming skills.
 * Gain hands-on experience in Artificial Intelligence.
@@ -36,10 +36,11 @@ I am an Artificial Intelligence student, and this repository is dedicated to doc
 * Develop problem-solving and analytical skills.
 * Build a professional portfolio.
 
- Daily Learning Updates
+📅 Daily Learning Updates
 
 I will regularly update this repository with new concepts, tasks, projects, and skills gained throughout my Co-op Training.
 
 ⸻
 
-This repository represents my continuous learning, growth, and development in the field of Artificial Intelligence
+This repository represents my continuous learning, growth, and development in the field of Artificial Intelligence.
+
